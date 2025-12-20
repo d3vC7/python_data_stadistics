@@ -23,3 +23,8 @@ grupo_a = np.concatenate([
     np.array([150, 160, 155])  # Valores atípicos intencionales
 ])
 print(grupo_a)
+
+# Grupo B: Distribución normal sin valores atípicoss, 2025
+rng = np.random.default_rng()
+datos = rng.normal(loc=70, scale=10, size=80)
+print(datos)

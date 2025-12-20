@@ -1,10 +1,10 @@
 create an envinronment
-     python3 -m venv front
-     source ./front/bin/activate
+     python3 -m venv ingdatos
+     source ./ingdatos/bin/activate
 
 install depndencies
-    pip install streamlit flask requests
-
+    pip install pandas
+    
 generate requierments
     pip freeze > requirements.txt
 
